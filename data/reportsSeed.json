@@ -1,0 +1,35 @@
+[
+{
+"id": "r_1000",
+"type": "Pothole",
+"description": "Large pothole near intersection causing car damage",
+"street": "Main Road",
+"streetNumber": "12",
+"city": "Johannesburg",
+"municipality": "City of Johannesburg Metropolitan Municipality",
+"status": "Pending",
+"reporter": {"firstName":"Nomsa","phone":"0711234567","email":"nomsa@example.co.za"}
+},
+{
+"id": "r_1001",
+"type": "Garbage not collected",
+"description": "Household garbage not collected for 2 weeks",
+"street": "Third Ave",
+"streetNumber": "45",
+"city": "Sandton",
+"municipality": "City of Johannesburg Metropolitan Municipality",
+"status": "In Progress",
+"reporter": {"firstName":"Thabo","phone":"0722345678","email":"thabo@example.co.za"}
+},
+{
+"id": "r_1002",
+"type": "Street light",
+"description": "Street light not working on corner",
+"street": "Oak Street",
+"streetNumber": "3",
+"city": "Pretoria",
+"municipality": "City of Tshwane Metropolitan Municipality",
+"status": "Resolved",
+"reporter": {"firstName":"Ayesha","phone":"0733456789","email":"ayesha@example.co.za"}
+}
+]
